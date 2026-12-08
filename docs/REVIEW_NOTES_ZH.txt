@@ -1,0 +1,22 @@
+老师审阅说明（2026-12-08）
+
+一、论文修改
+1. 首页脚注加入指定基金原文，项目号 202201100401017。
+2. Introduction 末尾加入项目链接 https://github.com/ZehuaChenLab/ReScore。
+3. Fig.1 图题明确为 Motivation diagram；原文 schematic 本来也是“示意图”，不是 manuscript（手稿），本次统一用 diagram。
+4. 将 two dates 等表述明确为处理 I1、I2 的两个时相分支共享编码器、适配器和 DSFR 参数。dates（日期/时相）与 data（数据）是不同词。
+5. 为保留五页，精简了阈值分析中与表格重复的文字。结果数值、六张原始图件、作者署名均保留。
+6. 修订版已实际编译并逐页检查为五页，引用、ORCID 和 GitHub 链接保留。
+
+二、GitHub 材料
+ReScore_GitHub 是供老师审阅修改的仓库展示文件夹；修改 README.md 即可调整首页，docs/ABLATIONS.md 可调整消融说明。
+图件按总体框架、动机、DSFR、CSM、定性结果、DSFR 特征响应组织。CSV 数值直接读取最终 Overleaf 源码。
+未修改实验图内容；PNG 是原 PDF 的渲染，定性结果图片使用论文相同的裁切范围。原始 PDF 一并保留。
+没有添加训练代码、安装命令或权重下载承诺，没有选择开源许可证，也没有向实验室 GitHub 推送。
+科研数据和源代码的最终公开范围、发表信息及许可证由老师确认。
+
+桌面原来的两份 Overleaf 最终导出保持不动，新修改另存本目录。
+
+最新作者信息更新：屈智霖仅署名 School of Computer Science, East China Normal University，邮箱 52305901018@stu.ecnu.edu.cn。其他三位作者单位及邮箱不变；作者顺序和 ORCID 不变。
+
+交付版本：V5（2026-12-08），包含最新的屈智霖单位与邮箱。
